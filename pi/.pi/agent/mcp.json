@@ -15,7 +15,8 @@
         "run",
         "--script",
         "/home/g36maid/Code/AI/ghidra-mcp/bridge_mcp_ghidra.py"
-      ]
+      ],
+      "enabled": false
     },
     "artex": {
       "command": "/home/g36maid/Code/artex-mcp/.venv/bin/python",

@@ -1,6 +1,13 @@
-
 [Default Applications]
 x-scheme-handler/discord-1216669957799018608=discord-1216669957799018608.desktop
 x-scheme-handler/zcode=zcode.desktop
 x-scheme-handler/magpie=magpie.desktop
 x-scheme-handler/t3code=com.t3tools.T3Code.desktop
+x-scheme-handler/tg=userapp-Telegram Desktop-TCE6Y3.desktop
+x-scheme-handler/tonsite=userapp-Telegram Desktop-POL6Y3.desktop
+x-scheme-handler/ton=userapp-Telegram Desktop-4GR6Y3.desktop
+
+[Added Associations]
+x-scheme-handler/tg=userapp-Telegram Desktop-TCE6Y3.desktop;
+x-scheme-handler/tonsite=userapp-Telegram Desktop-POL6Y3.desktop;
+x-scheme-handler/ton=userapp-Telegram Desktop-4GR6Y3.desktop;

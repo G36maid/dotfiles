@@ -28,7 +28,8 @@
         "ARTEX_URL": "http://127.0.0.1:8787",
         "ARTEX_ALLOW_HTTP": "1",
         "ARTEX_ADMIN_PASSWORD_FILE": "/home/g36maid/.config/artex-mcp/admin-password"
-      }
+      },
+      "enabled": false
     }
   }
 }

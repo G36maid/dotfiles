@@ -23,7 +23,7 @@
 -- ============================================================================
 
 -- >>> EDIT THIS LINE PER HOST <<<
-local current = "archfw13" -- "archfw13" | "g36archpc" | <new profile key>
+local current = "g36archpc" -- "archfw13" | "g36archpc" | <new profile key>
 
 local profiles = {
     -- Base profile (desktop-oriented). Also the fallback for any field a

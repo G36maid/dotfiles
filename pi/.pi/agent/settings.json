@@ -2,6 +2,7 @@
   "theme": "dark",
   "defaultProvider": "magpie",
   "defaultModel": "group/glm-5.3-flash-fast",
+  "shellCommandPrefix": "export GIT_EDITOR=true GIT_SEQUENCE_EDITOR=true",
   "defaultTools": [
     "read",
     "bash",

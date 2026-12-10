@@ -8,9 +8,15 @@
 
 local M = require("modules.machine")
 
+-- App-launching binds go through uwsm: each app gets its own systemd scope
+-- (app-*.scope), so when the OOM killer kills one app, only that app dies —
+-- not the whole wayland-wm@hyprland.desktop.service unit (OOMPolicy=stop).
+-- Apps picked in wofi share wofi's scope (wofi exits after exec, children
+-- stay in the scope). kitty is exempt: it already puts every window in its
+-- own kitty-*.scope.
 local terminal    = "kitty"
-local fileManager = "dolphin"
-local menu        = "wofi --show drun"
+local fileManager = "uwsm-app -- dolphin"
+local menu        = "uwsm-app -- wofi --show drun"
 local mainMod     = "SUPER"
 
 -- ---- apps / window ops ----
@@ -24,7 +30,7 @@ hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())       -- dwindle
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit")) -- dwindle
 hl.bind(mainMod .. " + K", hl.dsp.layout("swapsplit"))   -- dwindle
 
-hl.bind("SUPER + SHIFT + Q", hl.dsp.exec_cmd("firefox"))
+hl.bind("SUPER + SHIFT + Q", hl.dsp.exec_cmd("uwsm-app -- firefox"))
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen())
 
 -- ---- machine-specific exec binds (e.g. laptop: hyprlock + keyboard backlight) ----

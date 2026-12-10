@@ -39,7 +39,7 @@ My Arch Linux + Hyprland dotfiles, managed with [GNU Stow](https://www.gnu.org/s
 ### Core (pacman)
 
 ```bash
-sudo pacman -S --needed stow zsh tmux vim kitty hyprland waybar wofi \
+sudo pacman -S --needed stow zsh tmux vim kitty hyprland uwsm waybar wofi \
   fastfetch fcitx5 zellij yazi btop htop bottom bashtop lazygit lazydocker \
   starship gdb zimfw zoxide
 ```
@@ -61,6 +61,7 @@ sudo pacman -S --needed hyprshot hypridle hyprlock hyprpaper playerctl \
 | `wireplumber` (`wpctl`) | Volume up/down/mute + mic mute keys |
 | `nm-applet` / `blueman-applet` | Autostart tray icons (network / bluetooth) |
 | `hypridle` / `hyprlock` / `hyprpaper` | Autostart (idle daemon, screen locker, wallpaper) |
+| `uwsm` / `uwsm-app` | App-scoping: keybinds launch dolphin/wofi/firefox via `uwsm-app`, autostart launches firefox via `uwsm app` — each app gets its own systemd scope so an OOM kill can't take down the desktop unit. The SDDM-launched session itself runs under uwsm (`wayland-wm@hyprland.desktop.service`); an `OOMPolicy=continue` drop-in under `hypr/.config/systemd/user/` keeps it alive if a resident process ever gets OOM-killed |
 
 ### Fonts
 

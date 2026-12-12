@@ -1,7 +1,7 @@
 {
   "theme": "dark",
   "defaultProvider": "magpie",
-  "defaultModel": "group/glm-5.3-flash-fast",
+  "defaultModel": "group/glm-5.3-flash-value",
   "shellCommandPrefix": "export GIT_EDITOR=true GIT_SEQUENCE_EDITOR=true",
   "defaultTools": [
     "read",
@@ -25,7 +25,7 @@
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
     "{\"source\":\"npm:pi-tool-display\",\"scope\":\"user\"}": "0.5.0",
-    "{\"source\":\"git:github.com/G36maid/pi-unhappy-index\",\"scope\":\"user\"}": "0.6.1"
+    "{\"source\":\"git:github.com/G36maid/pi-unhappy-index\",\"scope\":\"user\"}": "0.7.0"
   },
   "deviceId": "417c3fb5-0b6f-4e36-add0-d41dc768f50d",
   "markdown": {

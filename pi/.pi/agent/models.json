@@ -9,12 +9,12 @@
       },
       "models": [
         {
-          "contextWindow": 1048576,
+          "contextWindow": 1000000,
           "cost": {
-            "cacheRead": 0.29879,
+            "cacheRead": 0.26,
             "cacheWrite": 0,
-            "input": 1.19516,
-            "output": 4.18306
+            "input": 1.4,
+            "output": 4.4
           },
           "id": "auto/glm-5.3",
           "input": [
@@ -23,9 +23,32 @@
           ],
           "maxTokens": 131072,
           "name": "GLM-5.3 · routing group",
-          "promptCache": {
-            "short": 300
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": "max",
+            "medium": null,
+            "minimal": null,
+            "off": null,
+            "xhigh": null
+          }
+        },
+        {
+          "contextWindow": 1000000,
+          "cost": {
+            "cacheRead": 0.03436,
+            "cacheWrite": 0,
+            "input": 0.11952,
+            "output": 0.41831
           },
+          "id": "group/glm-5.3-flash-fast",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 131072,
+          "name": "GLM-5.3-flash fast · routing group",
           "reasoning": true,
           "thinkingLevelMap": {
             "high": "high",
@@ -45,35 +68,6 @@
             "input": 0.11952,
             "output": 0.41831
           },
-          "id": "group/glm-5.3-flash-fast",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 131072,
-          "name": "GLM-5.3-flash fast · routing group",
-          "promptCache": {
-            "short": 300
-          },
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": null,
-            "minimal": null,
-            "off": null,
-            "xhigh": null
-          }
-        },
-        {
-          "contextWindow": 1048576,
-          "cost": {
-            "cacheRead": 0,
-            "cacheWrite": 0,
-            "input": 0,
-            "output": 0
-          },
           "id": "group/glm-5.3-flash-value",
           "input": [
             "text",
@@ -81,9 +75,6 @@
           ],
           "maxTokens": 131072,
           "name": "GLM-5.3-flash value · routing group",
-          "promptCache": {
-            "short": 300
-          },
           "reasoning": true,
           "thinkingLevelMap": {
             "high": "high",
@@ -97,6 +88,12 @@
         },
         {
           "contextWindow": 1000000,
+          "cost": {
+            "cacheRead": 0.29879,
+            "cacheWrite": 0,
+            "input": 1.19516,
+            "output": 4.18306
+          },
           "id": "auto/glm-5.4",
           "input": [
             "text",
@@ -104,9 +101,6 @@
           ],
           "maxTokens": 131072,
           "name": "GLM-5.4 · routing group",
-          "promptCache": {
-            "short": 300
-          },
           "reasoning": true,
           "thinkingLevelMap": {
             "high": "high",
@@ -119,7 +113,7 @@
           }
         },
         {
-          "contextWindow": 200000,
+          "contextWindow": 202752,
           "id": "auto/glm-5-turbo",
           "input": [
             "text",
@@ -127,19 +121,7 @@
           ],
           "maxTokens": 131072,
           "name": "GLM-5-Turbo · routing group",
-          "promptCache": {
-            "short": 300
-          },
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": null,
-            "max": null,
-            "medium": null,
-            "minimal": null,
-            "off": "none",
-            "xhigh": null
-          }
+          "reasoning": true
         },
         {
           "api": "openai-responses",
@@ -208,35 +190,6 @@
           }
         },
         {
-          "contextWindow": 1000000,
-          "cost": {
-            "cacheRead": 0.01,
-            "cacheWrite": 0.125,
-            "input": 0.1,
-            "output": 0.5
-          },
-          "id": "auto/claude-haiku-5-5",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 128000,
-          "name": "Claude Haiku 5.5 · routing group",
-          "promptCache": {
-            "short": 300
-          },
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": "medium",
-            "minimal": null,
-            "off": null,
-            "xhigh": "xhigh"
-          }
-        },
-        {
           "contextWindow": 1048576,
           "cost": {
             "cacheRead": 0.3,
@@ -263,165 +216,7 @@
           }
         },
         {
-          "api": "openai-responses",
-          "compat": {
-            "supportsStrictMode": true
-          },
-          "contextWindow": 500000,
-          "cost": {
-            "cacheRead": 0.1,
-            "cacheWrite": 2.5,
-            "input": 2,
-            "output": 10
-          },
-          "id": "auto/gpt-6.1-sol",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 128000,
-          "name": "GPT-6.1 Sol · routing group",
-          "promptCache": {
-            "short": 300
-          },
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": "medium",
-            "minimal": null,
-            "off": null,
-            "xhigh": "xhigh"
-          }
-        },
-        {
-          "api": "openai-responses",
-          "compat": {
-            "supportsStrictMode": true
-          },
-          "contextWindow": 272000,
-          "cost": {
-            "cacheRead": 1,
-            "cacheWrite": 12.5,
-            "input": 10,
-            "output": 50
-          },
-          "id": "auto/gpt-6-astra",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 128000,
-          "name": "GPT-6 Astra · routing group",
-          "promptCache": {
-            "short": 300
-          },
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": "medium",
-            "minimal": null,
-            "off": null,
-            "xhigh": "xhigh"
-          }
-        },
-        {
-          "api": "openai-responses",
-          "compat": {
-            "supportsStrictMode": true
-          },
-          "contextWindow": 272000,
-          "cost": {
-            "cacheRead": 0.2,
-            "cacheWrite": 2.5,
-            "input": 2,
-            "output": 10
-          },
-          "id": "auto/gpt-6-sol",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 128000,
-          "name": "GPT-6 Sol · routing group",
-          "promptCache": {
-            "short": 300
-          },
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": "medium",
-            "minimal": null,
-            "off": null,
-            "xhigh": "xhigh"
-          }
-        },
-        {
-          "api": "openai-responses",
-          "compat": {
-            "supportsStrictMode": true
-          },
-          "contextWindow": 272000,
-          "cost": {
-            "cacheRead": 0.4,
-            "cacheWrite": 5,
-            "input": 4,
-            "output": 20
-          },
-          "id": "auto/gpt-5.6-sol",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 128000,
-          "name": "GPT-5.6 Sol · routing group",
-          "promptCache": {
-            "short": 300
-          },
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": "medium",
-            "minimal": null,
-            "off": null,
-            "xhigh": "xhigh"
-          }
-        },
-        {
-          "contextWindow": 983040,
-          "cost": {
-            "cacheRead": 0.075,
-            "cacheWrite": 0,
-            "input": 0.75,
-            "output": 3.75
-          },
-          "id": "auto/gemini-3.8-flash",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 65536,
-          "name": "Gemini 3.8 Flash · routing group",
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": null,
-            "medium": "medium",
-            "minimal": null,
-            "off": null,
-            "xhigh": null
-          }
-        },
-        {
-          "contextWindow": 1048576,
+          "contextWindow": 1000000,
           "cost": {
             "cacheRead": 0.003,
             "cacheWrite": 0,
@@ -481,7 +276,7 @@
           "reasoning": true
         },
         {
-          "contextWindow": 204800,
+          "contextWindow": 202752,
           "cost": {
             "cacheRead": 0.11,
             "cacheWrite": 0,
@@ -498,7 +293,7 @@
           "reasoning": true
         },
         {
-          "contextWindow": 204800,
+          "contextWindow": 202752,
           "cost": {
             "cacheRead": 0.08964,
             "cacheWrite": 0,
@@ -515,7 +310,7 @@
           "reasoning": true
         },
         {
-          "contextWindow": 204800,
+          "contextWindow": 202752,
           "cost": {
             "cacheRead": 0.1494,
             "cacheWrite": 0,
@@ -532,7 +327,7 @@
           "reasoning": true
         },
         {
-          "contextWindow": 200000,
+          "contextWindow": 202752,
           "id": "zai/glm-5-turbo",
           "input": [
             "text",
@@ -543,7 +338,7 @@
           "reasoning": true
         },
         {
-          "contextWindow": 200000,
+          "contextWindow": 202752,
           "cost": {
             "cacheRead": 0.19421,
             "cacheWrite": 0,
@@ -691,6 +486,12 @@
         },
         {
           "contextWindow": 1000000,
+          "cost": {
+            "cacheRead": 0.29879,
+            "cacheWrite": 0,
+            "input": 1.19516,
+            "output": 4.18306
+          },
           "id": "zai/glm-5.4",
           "input": [
             "text",
@@ -1056,23 +857,6 @@
           }
         },
         {
-          "contextWindow": 262144,
-          "cost": {
-            "cacheRead": 0.19,
-            "cacheWrite": 0,
-            "input": 0.95,
-            "output": 4
-          },
-          "id": "opencode-go/kimi-k2.7-code",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 262144,
-          "name": "Kimi K2.7 Code · OpenCode Go",
-          "reasoning": true
-        },
-        {
           "contextWindow": 1048576,
           "cost": {
             "cacheRead": 0.3,
@@ -1164,60 +948,8 @@
             "text",
             "image"
           ],
-          "maxTokens": 512000,
+          "maxTokens": 524288,
           "name": "MiniMax M3.1 Flash · OpenCode Go",
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": "medium",
-            "minimal": null,
-            "off": null,
-            "xhigh": "xhigh"
-          }
-        },
-        {
-          "contextWindow": 1000000,
-          "cost": {
-            "cacheRead": 0.1,
-            "cacheWrite": 0,
-            "input": 1,
-            "output": 2.7
-          },
-          "id": "opencode-go/step-5-preview",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 65536,
-          "name": "Step 5 Preview · OpenCode Go",
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": null,
-            "medium": "medium",
-            "minimal": null,
-            "off": null,
-            "xhigh": null
-          }
-        },
-        {
-          "contextWindow": 1048576,
-          "cost": {
-            "cacheRead": 0,
-            "cacheWrite": 0,
-            "input": 0,
-            "output": 0
-          },
-          "id": "opencode-go/beam-free",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 131072,
-          "name": "Beam Free · OpenCode Go",
           "reasoning": true,
           "thinkingLevelMap": {
             "high": "high",
@@ -1331,6 +1063,96 @@
           }
         },
         {
+          "contextWindow": 262144,
+          "cost": {
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "input": 0,
+            "output": 0
+          },
+          "id": "opencode-go/iceman-contributor-free",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 131072,
+          "name": "Iceman Contributor Free · OpenCode Go",
+          "reasoning": true
+        },
+        {
+          "contextWindow": 1048576,
+          "cost": {
+            "cacheRead": 0.2,
+            "cacheWrite": 0,
+            "input": 4,
+            "output": 20
+          },
+          "id": "opencode-go/gemini-4-argon",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 65536,
+          "name": "Gemini 4 Argon · OpenCode Go",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": null,
+            "medium": "medium",
+            "minimal": null,
+            "off": null,
+            "xhigh": null
+          }
+        },
+        {
+          "contextWindow": 983040,
+          "cost": {
+            "cacheRead": 0.042,
+            "cacheWrite": 0,
+            "input": 0.834,
+            "output": 2.501
+          },
+          "id": "opencode-go/hy4",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 65536,
+          "name": "Hy4 · OpenCode Go",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": null,
+            "max": null,
+            "medium": null,
+            "minimal": null,
+            "off": "none",
+            "xhigh": null
+          }
+        },
+        {
+          "contextWindow": 1048576,
+          "cost": {
+            "cacheRead": 0.03436,
+            "cacheWrite": 0,
+            "input": 0.11952,
+            "output": 0.41831
+          },
+          "id": "sparkdash/GLM-5.3-Flash",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 32000,
+          "name": "GLM-5.3-Flash (local · sparkDash) · sparkDash",
+          "reasoning": true
+        },
+        {
+          "api": "openai-responses",
+          "compat": {
+            "supportsStrictMode": true
+          },
           "contextWindow": 1048576,
           "cost": {
             "cacheRead": 0,
@@ -1357,451 +1179,6 @@
           }
         },
         {
-          "contextWindow": 256000,
-          "cost": {
-            "cacheRead": 0.03,
-            "cacheWrite": 0,
-            "input": 0.3,
-            "output": 0.9
-          },
-          "id": "mistral/codestral-2508",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 8192,
-          "name": "Codestral 25.08 · Mistral",
-          "reasoning": false
-        },
-        {
-          "contextWindow": 256000,
-          "cost": {
-            "cacheRead": 0.03,
-            "cacheWrite": 0,
-            "input": 0.3,
-            "output": 0.9
-          },
-          "id": "mistral/codestral-latest",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 4096,
-          "name": "codestral-2508 · Mistral",
-          "reasoning": false
-        },
-        {
-          "contextWindow": 256000,
-          "id": "mistral/mistral-code-latest",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 32768,
-          "name": "codestral-2508 · Mistral",
-          "reasoning": false
-        },
-        {
-          "id": "mistral/mistral-code-fim-latest",
-          "input": [
-            "text",
-            "image"
-          ],
-          "name": "codestral-2508 · Mistral",
-          "reasoning": false
-        },
-        {
-          "contextWindow": 1048576,
-          "cost": {
-            "cacheRead": 0.007,
-            "cacheWrite": 0,
-            "input": 0.3,
-            "output": 1.2
-          },
-          "id": "mistral/deepseek-v4-1-flash-1017",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 128000,
-          "name": "DeepSeek V4.1 Flash 1017 · Mistral",
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": null,
-            "minimal": null,
-            "off": "none",
-            "xhigh": null
-          }
-        },
-        {
-          "contextWindow": 1048576,
-          "cost": {
-            "cacheRead": 0.14,
-            "cacheWrite": 0,
-            "input": 1.4,
-            "output": 4.4
-          },
-          "id": "mistral/glm-5-2",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 131072,
-          "name": "GLM-5.2 · Mistral",
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": null,
-            "max": "max",
-            "medium": null,
-            "minimal": null,
-            "off": "none",
-            "xhigh": null
-          }
-        },
-        {
-          "contextWindow": 1048576,
-          "cost": {
-            "cacheRead": 0.14,
-            "cacheWrite": 0,
-            "input": 1.4,
-            "output": 4.4
-          },
-          "id": "mistral/zai-glm-5-2",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 131072,
-          "name": "glm-5-2 · Mistral",
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": null,
-            "max": "max",
-            "medium": null,
-            "minimal": null,
-            "off": "none",
-            "xhigh": null
-          }
-        },
-        {
-          "contextWindow": 1048576,
-          "cost": {
-            "cacheRead": 0.14,
-            "cacheWrite": 0,
-            "input": 1.4,
-            "output": 4.4
-          },
-          "id": "mistral/zai-glm-5-3",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 131072,
-          "name": "GLM-5.3 · Mistral",
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": null,
-            "minimal": null,
-            "off": null,
-            "xhigh": null
-          }
-        },
-        {
-          "contextWindow": 204800,
-          "cost": {
-            "cacheRead": 0.1494,
-            "cacheWrite": 0,
-            "input": 0.59758,
-            "output": 2.68911
-          },
-          "id": "mistral/zai-glm-5",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 131072,
-          "name": "zai-glm-5-3 · Mistral",
-          "reasoning": true
-        },
-        {
-          "id": "mistral/zai-glm-latest",
-          "input": [
-            "text",
-            "image"
-          ],
-          "name": "zai-glm-5-3 · Mistral",
-          "reasoning": false
-        },
-        {
-          "id": "mistral/glm-5-latest",
-          "input": [
-            "text",
-            "image"
-          ],
-          "name": "zai-glm-5-3 · Mistral",
-          "reasoning": false
-        },
-        {
-          "contextWindow": 1048576,
-          "cost": {
-            "cacheRead": 0.03,
-            "cacheWrite": 0,
-            "input": 0.15,
-            "output": 0.5
-          },
-          "id": "mistral/zai-glm-5-3-flash",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 131072,
-          "name": "GLM-5.3-Flash · Mistral",
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": null,
-            "minimal": null,
-            "off": null,
-            "xhigh": null
-          }
-        },
-        {
-          "contextWindow": 262144,
-          "cost": {
-            "cacheRead": 0.02,
-            "cacheWrite": 0,
-            "input": 0.2,
-            "output": 0.2
-          },
-          "id": "mistral/ministral-14b-2512",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 262144,
-          "name": "Ministral 3 14B · Mistral",
-          "reasoning": false
-        },
-        {
-          "contextWindow": 262144,
-          "cost": {
-            "cacheRead": 0.02,
-            "cacheWrite": 0,
-            "input": 0.2,
-            "output": 0.2
-          },
-          "id": "mistral/ministral-14b-latest",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 262144,
-          "name": "ministral-14b-2512 · Mistral",
-          "reasoning": false
-        },
-        {
-          "contextWindow": 131072,
-          "cost": {
-            "cacheRead": 0.01,
-            "cacheWrite": 0,
-            "input": 0.1,
-            "output": 0.1
-          },
-          "id": "mistral/ministral-3b-2512",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 131072,
-          "name": "Ministral 3 3B · Mistral",
-          "reasoning": false
-        },
-        {
-          "contextWindow": 131072,
-          "cost": {
-            "cacheRead": 0.01,
-            "cacheWrite": 0,
-            "input": 0.1,
-            "output": 0.1
-          },
-          "id": "mistral/ministral-3b-latest",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 131072,
-          "name": "ministral-3b-2512 · Mistral",
-          "reasoning": false
-        },
-        {
-          "contextWindow": 262144,
-          "cost": {
-            "cacheRead": 0.015,
-            "cacheWrite": 0,
-            "input": 0.15,
-            "output": 0.15
-          },
-          "id": "mistral/ministral-8b-2512",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 262144,
-          "name": "Ministral 3 8B · Mistral",
-          "reasoning": false
-        },
-        {
-          "contextWindow": 262144,
-          "cost": {
-            "cacheRead": 0.015,
-            "cacheWrite": 0,
-            "input": 0.15,
-            "output": 0.15
-          },
-          "id": "mistral/ministral-8b-latest",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 262144,
-          "name": "ministral-8b-2512 · Mistral",
-          "reasoning": false
-        },
-        {
-          "contextWindow": 262144,
-          "cost": {
-            "cacheRead": 0.05,
-            "cacheWrite": 0,
-            "input": 0.5,
-            "output": 1.5
-          },
-          "id": "mistral/mistral-large-2512",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 262144,
-          "name": "Mistral Large 3 · Mistral",
-          "reasoning": false
-        },
-        {
-          "contextWindow": 1048576,
-          "cost": {
-            "cacheRead": 0.07,
-            "cacheWrite": 0,
-            "input": 0.7,
-            "output": 2.1
-          },
-          "id": "mistral/mistral-large-4",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 262144,
-          "name": "Mistral Large 4 · Mistral",
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": null,
-            "medium": "medium",
-            "minimal": null,
-            "off": null,
-            "xhigh": null
-          }
-        },
-        {
-          "contextWindow": 1048576,
-          "id": "mistral/mistral-large-4-0",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 262144,
-          "name": "mistral-large-4 · Mistral",
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": null,
-            "max": null,
-            "medium": null,
-            "minimal": null,
-            "off": "none",
-            "xhigh": null
-          }
-        },
-        {
-          "contextWindow": 1048576,
-          "cost": {
-            "cacheRead": 0.07,
-            "cacheWrite": 0,
-            "input": 0.7,
-            "output": 2.1
-          },
-          "id": "mistral/mistral-large-latest",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 262144,
-          "name": "mistral-large-4 · Mistral",
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": null,
-            "medium": "medium",
-            "minimal": null,
-            "off": null,
-            "xhigh": null
-          }
-        },
-        {
-          "contextWindow": 262144,
-          "cost": {
-            "cacheRead": 0.15,
-            "cacheWrite": 0,
-            "input": 1.5,
-            "output": 7.5
-          },
-          "id": "mistral/mistral-medium-latest",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 262144,
-          "name": "Mistral Medium (latest) · Mistral",
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": null,
-            "max": null,
-            "medium": null,
-            "minimal": null,
-            "off": "none",
-            "xhigh": null
-          }
-        },
-        {
-          "id": "mistral/mistral-medium",
-          "input": [
-            "text",
-            "image"
-          ],
-          "name": "mistral-medium-latest · Mistral",
-          "reasoning": false
-        },
-        {
           "api": "openai-responses",
           "compat": {
             "supportsStrictMode": true
@@ -1819,7 +1196,40 @@
             "image"
           ],
           "maxTokens": 128000,
-          "name": "GPT-6.2-Sol · Codex",
+          "name": "GPT-6.2-Sol · ChatGPT",
+          "promptCache": {
+            "short": 300
+          },
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": "max",
+            "medium": "medium",
+            "minimal": null,
+            "off": null,
+            "xhigh": "xhigh"
+          }
+        },
+        {
+          "api": "openai-responses",
+          "compat": {
+            "supportsStrictMode": true
+          },
+          "contextWindow": 272000,
+          "cost": {
+            "cacheRead": 0.4,
+            "cacheWrite": 10,
+            "input": 8,
+            "output": 40
+          },
+          "id": "codex/gpt-6.3-astra",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 128000,
+          "name": "GPT-6.3-Astra · ChatGPT",
           "promptCache": {
             "short": 300
           },
@@ -1852,40 +1262,7 @@
             "image"
           ],
           "maxTokens": 128000,
-          "name": "GPT-6.2-Astra · Codex",
-          "promptCache": {
-            "short": 300
-          },
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": "medium",
-            "minimal": null,
-            "off": null,
-            "xhigh": "xhigh"
-          }
-        },
-        {
-          "api": "openai-responses",
-          "compat": {
-            "supportsStrictMode": true
-          },
-          "contextWindow": 500000,
-          "cost": {
-            "cacheRead": 0.1,
-            "cacheWrite": 2.5,
-            "input": 2,
-            "output": 10
-          },
-          "id": "codex/gpt-6.1-sol",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 128000,
-          "name": "GPT-6.1-Sol · Codex",
+          "name": "GPT-6.2-Astra · ChatGPT",
           "promptCache": {
             "short": 300
           },
@@ -1918,7 +1295,40 @@
             "image"
           ],
           "maxTokens": 128000,
-          "name": "GPT-6.1 Terra · Codex",
+          "name": "GPT-6.1 Terra · ChatGPT",
+          "promptCache": {
+            "short": 300
+          },
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": "max",
+            "medium": "medium",
+            "minimal": null,
+            "off": null,
+            "xhigh": "xhigh"
+          }
+        },
+        {
+          "api": "openai-responses",
+          "compat": {
+            "supportsStrictMode": true
+          },
+          "contextWindow": 500000,
+          "cost": {
+            "cacheRead": 0.1,
+            "cacheWrite": 2.5,
+            "input": 2,
+            "output": 10
+          },
+          "id": "codex/gpt-6.1-sol",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 128000,
+          "name": "GPT-6.1-Sol · ChatGPT",
           "promptCache": {
             "short": 300
           },
@@ -1951,7 +1361,7 @@
             "image"
           ],
           "maxTokens": 128000,
-          "name": "GPT-6-Astra · Codex",
+          "name": "GPT-6-Astra · ChatGPT",
           "promptCache": {
             "short": 300
           },
@@ -1984,7 +1394,7 @@
             "image"
           ],
           "maxTokens": 128000,
-          "name": "GPT-6-Sol · Codex",
+          "name": "GPT-6-Sol · ChatGPT",
           "promptCache": {
             "short": 300
           },
@@ -2017,73 +1427,7 @@
             "image"
           ],
           "maxTokens": 128000,
-          "name": "GPT-6-Luna · Codex",
-          "promptCache": {
-            "short": 300
-          },
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": "medium",
-            "minimal": null,
-            "off": null,
-            "xhigh": "xhigh"
-          }
-        },
-        {
-          "api": "openai-responses",
-          "compat": {
-            "supportsStrictMode": true
-          },
-          "contextWindow": 272000,
-          "cost": {
-            "cacheRead": 0.4,
-            "cacheWrite": 5,
-            "input": 4,
-            "output": 20
-          },
-          "id": "codex/gpt-5.6-sol",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 128000,
-          "name": "GPT-5.6-Sol · Codex",
-          "promptCache": {
-            "short": 300
-          },
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": "medium",
-            "minimal": null,
-            "off": null,
-            "xhigh": "xhigh"
-          }
-        },
-        {
-          "api": "openai-responses",
-          "compat": {
-            "supportsStrictMode": true
-          },
-          "contextWindow": 272000,
-          "cost": {
-            "cacheRead": 0.2,
-            "cacheWrite": 2.5,
-            "input": 2,
-            "output": 12
-          },
-          "id": "codex/gpt-5.6-terra",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 128000,
-          "name": "GPT-5.6-Terra · Codex",
+          "name": "GPT-6-Luna · ChatGPT",
           "promptCache": {
             "short": 300
           },
@@ -2116,7 +1460,7 @@
             "image"
           ],
           "maxTokens": 128000,
-          "name": "GPT-5.6-Luna · Codex",
+          "name": "GPT-5.6-Luna · ChatGPT",
           "promptCache": {
             "short": 300
           },
@@ -2129,364 +1473,6 @@
             "minimal": null,
             "off": null,
             "xhigh": "xhigh"
-          }
-        },
-        {
-          "api": "anthropic-messages",
-          "baseUrl": "http://127.0.0.1:3425",
-          "compat": {
-            "forceAdaptiveThinking": true
-          },
-          "contextWindow": 936000,
-          "cost": {
-            "cacheRead": 0.25,
-            "cacheWrite": 12.5,
-            "input": 10,
-            "output": 50
-          },
-          "id": "copilot/claude-fable-5.1",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 128000,
-          "name": "Claude Fable 5.1 · Copilot",
-          "promptCache": {
-            "long": 3600,
-            "short": 300
-          },
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": "medium",
-            "minimal": null,
-            "xhigh": "xhigh"
-          }
-        },
-        {
-          "api": "anthropic-messages",
-          "baseUrl": "http://127.0.0.1:3425",
-          "compat": {
-            "forceAdaptiveThinking": true
-          },
-          "contextWindow": 1000000,
-          "cost": {
-            "cacheRead": 0.2,
-            "cacheWrite": 10,
-            "input": 8,
-            "output": 40
-          },
-          "id": "copilot/claude-fable-5.2",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 128000,
-          "name": "Claude Fable 5.2 · Copilot",
-          "promptCache": {
-            "long": 3600,
-            "short": 300
-          },
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": "medium",
-            "minimal": null,
-            "xhigh": "xhigh"
-          }
-        },
-        {
-          "api": "anthropic-messages",
-          "baseUrl": "http://127.0.0.1:3425",
-          "compat": {
-            "forceAdaptiveThinking": true
-          },
-          "contextWindow": 936000,
-          "cost": {
-            "cacheRead": 1,
-            "cacheWrite": 12.5,
-            "input": 10,
-            "output": 50
-          },
-          "id": "copilot/claude-fable-5",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 128000,
-          "name": "Claude Fable 5 · Copilot",
-          "promptCache": {
-            "long": 3600,
-            "short": 300
-          },
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": "medium",
-            "minimal": null,
-            "xhigh": "xhigh"
-          }
-        },
-        {
-          "api": "anthropic-messages",
-          "baseUrl": "http://127.0.0.1:3425",
-          "compat": {
-            "forceAdaptiveThinking": true
-          },
-          "contextWindow": 100000,
-          "cost": {
-            "cacheRead": 0.01,
-            "cacheWrite": 0.125,
-            "input": 0.1,
-            "output": 0.5
-          },
-          "id": "copilot/claude-haiku-5.5",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 100000,
-          "name": "Claude Haiku 5.5 · Copilot",
-          "promptCache": {
-            "long": 3600,
-            "short": 300
-          },
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": "medium",
-            "minimal": null,
-            "xhigh": "xhigh"
-          }
-        },
-        {
-          "api": "anthropic-messages",
-          "baseUrl": "http://127.0.0.1:3425",
-          "compat": {
-            "forceAdaptiveThinking": true
-          },
-          "contextWindow": 936000,
-          "cost": {
-            "cacheRead": 1,
-            "cacheWrite": 12.5,
-            "input": 10,
-            "output": 50
-          },
-          "id": "copilot/claude-opus-4.8-fast",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 128000,
-          "name": "Claude Opus 4.8 (fast mode) · Copilot",
-          "promptCache": {
-            "long": 3600,
-            "short": 300
-          },
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": "medium",
-            "minimal": null,
-            "xhigh": "xhigh"
-          }
-        },
-        {
-          "api": "anthropic-messages",
-          "baseUrl": "http://127.0.0.1:3425",
-          "compat": {
-            "forceAdaptiveThinking": true
-          },
-          "contextWindow": 1000000,
-          "cost": {
-            "cacheRead": 0.2,
-            "cacheWrite": 5,
-            "input": 4,
-            "output": 20
-          },
-          "id": "copilot/claude-opus-5.5",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 128000,
-          "name": "Claude Opus 5.5 · Copilot",
-          "promptCache": {
-            "long": 3600,
-            "short": 300
-          },
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": "medium",
-            "minimal": null,
-            "xhigh": "xhigh"
-          }
-        },
-        {
-          "api": "anthropic-messages",
-          "baseUrl": "http://127.0.0.1:3425",
-          "compat": {
-            "forceAdaptiveThinking": true
-          },
-          "contextWindow": 936000,
-          "cost": {
-            "cacheRead": 0.5,
-            "cacheWrite": 6.25,
-            "input": 5,
-            "output": 25
-          },
-          "id": "copilot/claude-opus-5",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 128000,
-          "name": "Claude Opus 5 · Copilot",
-          "promptCache": {
-            "long": 3600,
-            "short": 300
-          },
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": "medium",
-            "minimal": null,
-            "xhigh": "xhigh"
-          }
-        },
-        {
-          "api": "anthropic-messages",
-          "baseUrl": "http://127.0.0.1:3425",
-          "compat": {
-            "forceAdaptiveThinking": true
-          },
-          "contextWindow": 936000,
-          "cost": {
-            "cacheRead": 0.1,
-            "cacheWrite": 2.5,
-            "input": 2,
-            "output": 10
-          },
-          "id": "copilot/claude-sonnet-5.5",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 128000,
-          "name": "Claude Sonnet 5.5 · Copilot",
-          "promptCache": {
-            "long": 3600,
-            "short": 300
-          },
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": "medium",
-            "minimal": null,
-            "xhigh": "xhigh"
-          }
-        },
-        {
-          "api": "anthropic-messages",
-          "baseUrl": "http://127.0.0.1:3425",
-          "compat": {
-            "forceAdaptiveThinking": true
-          },
-          "contextWindow": 936000,
-          "cost": {
-            "cacheRead": 0.2,
-            "cacheWrite": 2.5,
-            "input": 2,
-            "output": 10
-          },
-          "id": "copilot/claude-sonnet-5",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 128000,
-          "name": "Claude Sonnet 5 · Copilot",
-          "promptCache": {
-            "long": 3600,
-            "short": 300
-          },
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": "medium",
-            "minimal": null,
-            "xhigh": "xhigh"
-          }
-        },
-        {
-          "contextWindow": 983040,
-          "cost": {
-            "cacheRead": 0.075,
-            "cacheWrite": 0,
-            "input": 0.75,
-            "output": 3.75
-          },
-          "id": "copilot/gemini-3.8-flash",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 65536,
-          "name": "Gemini 3.8 Flash · Copilot",
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": null,
-            "medium": "medium",
-            "minimal": null,
-            "off": null,
-            "xhigh": null
-          }
-        },
-        {
-          "contextWindow": 983040,
-          "cost": {
-            "cacheRead": 0.1,
-            "cacheWrite": 0,
-            "input": 2,
-            "output": 10
-          },
-          "id": "copilot/gemini-4-argon",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 65536,
-          "name": "Gemini 4 Argon · Copilot",
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": null,
-            "medium": "medium",
-            "minimal": null,
-            "off": null,
-            "xhigh": null
           }
         },
         {
@@ -2529,105 +1515,6 @@
           },
           "contextWindow": 272000,
           "cost": {
-            "cacheRead": 0.4,
-            "cacheWrite": 5,
-            "input": 4,
-            "output": 20
-          },
-          "id": "copilot/gpt-5.6-sol",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 128000,
-          "name": "GPT-5.6 Sol · Copilot",
-          "promptCache": {
-            "short": 300
-          },
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": "medium",
-            "minimal": null,
-            "off": "none",
-            "xhigh": "xhigh"
-          }
-        },
-        {
-          "api": "openai-responses",
-          "compat": {
-            "supportsStrictMode": true
-          },
-          "contextWindow": 272000,
-          "cost": {
-            "cacheRead": 0.1,
-            "cacheWrite": 2.5,
-            "input": 2,
-            "output": 10
-          },
-          "id": "copilot/gpt-6.1-sol",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 128000,
-          "name": "GPT-6.1 Sol · Copilot",
-          "promptCache": {
-            "short": 300
-          },
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": "medium",
-            "minimal": null,
-            "off": null,
-            "xhigh": "xhigh"
-          }
-        },
-        {
-          "api": "openai-responses",
-          "compat": {
-            "supportsStrictMode": true
-          },
-          "contextWindow": 272000,
-          "cost": {
-            "cacheRead": 1,
-            "cacheWrite": 12.5,
-            "input": 10,
-            "output": 50
-          },
-          "id": "copilot/gpt-6-astra",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 128000,
-          "name": "GPT-6 Astra · Copilot",
-          "promptCache": {
-            "short": 300
-          },
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": "medium",
-            "minimal": null,
-            "off": null,
-            "xhigh": "xhigh"
-          }
-        },
-        {
-          "api": "openai-responses",
-          "compat": {
-            "supportsStrictMode": true
-          },
-          "contextWindow": 272000,
-          "cost": {
             "cacheRead": 0.01,
             "cacheWrite": 0.125,
             "input": 0.1,
@@ -2640,39 +1527,6 @@
           ],
           "maxTokens": 128000,
           "name": "GPT-6 Luna · Copilot",
-          "promptCache": {
-            "short": 300
-          },
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": "medium",
-            "minimal": null,
-            "off": "none",
-            "xhigh": "xhigh"
-          }
-        },
-        {
-          "api": "openai-responses",
-          "compat": {
-            "supportsStrictMode": true
-          },
-          "contextWindow": 272000,
-          "cost": {
-            "cacheRead": 0.2,
-            "cacheWrite": 2.5,
-            "input": 2,
-            "output": 10
-          },
-          "id": "copilot/gpt-6-sol",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 128000,
-          "name": "GPT-6 Sol · Copilot",
           "promptCache": {
             "short": 300
           },
@@ -2744,6 +1598,10 @@
           }
         },
         {
+          "api": "openai-responses",
+          "compat": {
+            "supportsStrictMode": true
+          },
           "contextWindow": 922000,
           "cost": {
             "cacheRead": 0.01,
@@ -2826,143 +1684,6 @@
           ],
           "name": "Auto · Copilot",
           "reasoning": false
-        },
-        {
-          "api": "anthropic-messages",
-          "baseUrl": "http://127.0.0.1:3425",
-          "contextWindow": 1000000,
-          "id": "zcode/GLM-5.4",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 128000,
-          "name": "GLM-5.4 · ZCode",
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": null,
-            "minimal": null,
-            "off": null,
-            "xhigh": null
-          }
-        },
-        {
-          "api": "anthropic-messages",
-          "baseUrl": "http://127.0.0.1:3425",
-          "compat": {
-            "forceAdaptiveThinking": true
-          },
-          "contextWindow": 1000000,
-          "cost": {
-            "cacheRead": 0.29879,
-            "cacheWrite": 0,
-            "input": 1.19516,
-            "output": 4.18306
-          },
-          "id": "zcode/GLM-5.3",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 128000,
-          "name": "GLM-5.3 · ZCode",
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": null,
-            "minimal": null,
-            "off": null,
-            "xhigh": null
-          }
-        },
-        {
-          "api": "anthropic-messages",
-          "baseUrl": "http://127.0.0.1:3425",
-          "compat": {
-            "forceAdaptiveThinking": true
-          },
-          "contextWindow": 1000000,
-          "cost": {
-            "cacheRead": 0.03436,
-            "cacheWrite": 0,
-            "input": 0.11952,
-            "output": 0.41831
-          },
-          "id": "zcode/GLM-5.3-Flash",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 128000,
-          "name": "GLM-5.3-Flash · ZCode",
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": "low",
-            "max": "max",
-            "medium": null,
-            "minimal": null,
-            "off": null,
-            "xhigh": null
-          }
-        },
-        {
-          "api": "anthropic-messages",
-          "baseUrl": "http://127.0.0.1:3425",
-          "compat": {
-            "forceAdaptiveThinking": true
-          },
-          "contextWindow": 1000000,
-          "cost": {
-            "cacheRead": 0.29879,
-            "cacheWrite": 0,
-            "input": 1.19516,
-            "output": 4.18306
-          },
-          "id": "zcode/GLM-5.2",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 128000,
-          "name": "GLM-5.2 · ZCode",
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": null,
-            "max": "max",
-            "medium": null,
-            "minimal": null,
-            "off": "none",
-            "xhigh": null
-          }
-        },
-        {
-          "api": "anthropic-messages",
-          "baseUrl": "http://127.0.0.1:3425",
-          "contextWindow": 200000,
-          "id": "zcode/GLM-5-Turbo",
-          "input": [
-            "text",
-            "image"
-          ],
-          "maxTokens": 64000,
-          "name": "GLM-5-Turbo · ZCode",
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "high": "high",
-            "low": null,
-            "max": null,
-            "medium": null,
-            "minimal": null,
-            "off": "none",
-            "xhigh": null
-          }
         }
       ],
       "name": "magpie"

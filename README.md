@@ -39,7 +39,7 @@ My Arch Linux + Hyprland dotfiles, managed with [GNU Stow](https://www.gnu.org/s
 ### Core (pacman)
 
 ```bash
-sudo pacman -S --needed stow zsh tmux vim kitty hyprland waybar wofi \
+sudo pacman -S --needed stow zsh tmux vim kitty hyprland uwsm waybar wofi \
   fastfetch fcitx5 zellij yazi btop htop bottom bashtop lazygit lazydocker \
   starship gdb zimfw zoxide
 ```
@@ -61,6 +61,7 @@ sudo pacman -S --needed hyprshot hypridle hyprlock hyprpaper playerctl \
 | `wireplumber` (`wpctl`) | Volume up/down/mute + mic mute keys |
 | `nm-applet` / `blueman-applet` | Autostart tray icons (network / bluetooth) |
 | `hypridle` / `hyprlock` / `hyprpaper` | Autostart (idle daemon, screen locker, wallpaper) |
+| `uwsm` / `uwsm-app` | App-scoping: keybinds launch dolphin/wofi/firefox via `uwsm-app`, autostart launches firefox via `uwsm app` — each app gets its own systemd scope so an OOM kill can't take down the desktop unit. The SDDM-launched session itself runs under uwsm (`wayland-wm@hyprland.desktop.service`); an `OOMPolicy=continue` drop-in under `hypr/.config/systemd/user/` keeps it alive if a resident process ever gets OOM-killed |
 
 ### Fonts
 
@@ -122,7 +123,7 @@ Each top-level directory is a Stow package that mirrors its target path under `$
 | `lazytuis/` | `.config/{lazygit,lazydocker}/` |
 | `opencode/` | `.config/opencode/{opencode.jsonc,package.json,rate-limit-fallback.json}`, `.config/opencode/{agents,commands}/` (custom subagents + slash commands) |
 | `pi/` | `.pi/agent/{settings.json,models.json,mcp.json}` + `.pi/agent/prompts/{init,init-deep,review}.md` + `.pi/agent/agents/*.md` (subagent definitions) + `.pi/agent/extensions/{subagent-tool-bridges.ts,subagents.json}` (pi-subagents extension + its config; layout/status prefs, safe to commit) + `.pi/agent/extensions/read-edit-hint/` (extension folder: bash cat/python → read/edit reminder, with its own package.json + vitest suite; nested-agents-md no longer lives here — it installs from git via `pi install git:github.com/G36maid/pi-nested-agents-md`, declared in settings.json) (pi coding agent config; `~/.pi` path is hardcoded by pi, so the stow package adopts it. `auth.json` and `web-search.json` (both can hold API keys) are stowed but gitignored — dangling symlinks until recreated per host. pi's runtime state (`npm/`, `sessions/`, `bin/`, caches) is written to the real `~/.pi` at run time and never lives in the repo) |
-| `agents/` | `.agents/skills/{convert-documents-to-markdown,ghidra,git-master,playwright-cli,staying-current}/` (Agent Skills in the cross-agent standard location — read natively by both pi and opencode ≥ 1.18, no per-agent symlinks needed) |
+| `agents/` | `.agents/skills/{convert-documents-to-markdown,ghidra,git-master,playwright-cli,staying-current}/` + 59 vendored pstack skills (poteto's engineering workflow: `poteto-mode` entry point + playbooks, `tdd`, `architect`, `why`, `how`, `arena`, `swarm`, `interrogate`, `unslop`, `no-comments`, 24 `principle-*` leaves, etc. — vendored from `cursor/plugins` `pstack/skills/` @ `c6a1d764ee9eb0308ee099e17c04e566c76128b9` (main, Dec 2026); `statechart/scripts/test/` TLA+/Lean fixtures trimmed; re-sync with `rsync -a --exclude 'statechart/scripts/test/' <upstream>/pstack/skills/ agents/.agents/skills/`) (Agent Skills in the cross-agent standard location — read natively by both pi and opencode ≥ 1.18, no per-agent symlinks needed) |
 | `misc/` | `.config/`: `hyfetch.json`, `dolphinrc`, `mimeapps.list`, `code-flags.conf` |
 
 > Two user-level configs are deliberately **not** stowed or tracked: `~/.config/btop/btop.conf` and `~/.config/QtProject.conf`. Both are rewritten by their own applications at runtime (btop persists its full state whenever you change theme/settings in the TUI; Qt apps continuously update window geometry and dialog state), so a symlink into this repo would produce endless noise diffs. They live as real files in `$HOME` (gitignored here); on a fresh machine just launch each app once and it regenerates sensible defaults.

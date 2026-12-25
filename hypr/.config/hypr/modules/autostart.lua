@@ -3,9 +3,9 @@
 --  Wiki: https://wiki.hypr.land/Configuring/Basics/Autostart/
 --
 --  hypridle is started here via exec-once (NOT the systemd user service):
---  these hosts do not use UWSM and graphical-session.target is not started,
---  so the shipped hypridle.service would never launch. exec-once works
---  everywhere and is the canonical method without a systemd session.
+--  hosts not launched through UWSM never start graphical-session.target,
+--  so the shipped hypridle.service would never launch. exec-once works in
+--  both modes (plain tty login and UWSM), so it stays the method here.
 --
 --  hyprlang `exec-once = cmd` -> hl.exec_cmd("cmd") inside an
 --  hl.on("hyprland.start") hook.
@@ -16,8 +16,11 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("hypridle")
 
     -- bar + wallpaper + browser + terminal
+    -- firefox (the resident memory hog) goes through `uwsm app` for a
+    -- dedicated systemd scope: an OOM kill then takes down only firefox,
+    -- not the whole desktop unit — see modules/binds.lua.
     hl.exec_cmd("hyprpaper & waybar")
-    hl.exec_cmd("kitty & firefox")
+    hl.exec_cmd("kitty & uwsm app -- firefox")
 
     -- tray / system applets
     hl.exec_cmd("nm-applet")

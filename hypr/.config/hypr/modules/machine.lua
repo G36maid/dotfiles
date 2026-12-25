@@ -18,6 +18,7 @@
 --    screenshot_key key for hyprshot binds ("PRINT" / "F11" / ...)
 --    env_extra      list of { "VAR", "value" } machine-specific env vars
 --    extra_binds    list of { mod=.., key=.., cmd=.. } machine-specific exec binds
+--    stream_monitor monitor (desc: selector) that streaming windows are pinned to
 --
 --  Consumed via `require("modules.machine")`.
 -- ============================================================================
@@ -103,9 +104,17 @@ local profiles = {
         },
     },
 
-    -- Desktop. Currently identical to `default`; override fields here as it
-    -- diverges.
-    g36archpc = {},
+    -- Desktop. Monitors matched by desc: so rules survive port changes.
+    g36archpc = {
+        monitors = {
+            { output = "desc:ASUSTek COMPUTER INC VG27A", mode = "highrr", position = "0x0",
+              scale = "auto", transform = 0, cm = "auto" },
+            { output = "desc:Acer Technologies", mode = "highrr", position = "auto-right",
+              scale = "auto", transform = 0, cm = "auto" },
+        },
+        -- Streaming target monitor (Sunshine captures this; windows pinned here).
+        stream_monitor = "desc:ASUSTek COMPUTER INC VG27A",
+    },
 }
 
 assert(profiles[current],

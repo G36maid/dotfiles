@@ -93,3 +93,28 @@ hl.window_rule({
 --     match = { class = "testfloatapp" },
 --     float = true,
 -- })
+
+-- ============================================================================
+--  Streaming: pin Steam / Big Picture / game windows to the streamed monitor.
+--  `stream_monitor` is per-host — see modules/machine.lua (desc: selector →
+--  survives monitor port changes). Sunshine captures the same monitor via
+--  sunshine.conf `output_name` (connector name there — update on port change).
+-- ============================================================================
+local M = require("modules.machine")
+if M.stream_monitor then
+    hl.window_rule({
+        name = "stream-steam-windows",
+        match = { class = "^steam$" },          -- main window + Big Picture
+        monitor = M.stream_monitor,
+    })
+    hl.window_rule({
+        name = "stream-mh-wilds",
+        match = { class = "^steam_app_2246340$" },
+        monitor = M.stream_monitor,
+    })
+    hl.window_rule({
+        name = "stream-mh-obt",
+        match = { class = "^steam_app_3065170$" },
+        monitor = M.stream_monitor,
+    })
+end

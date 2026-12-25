@@ -31,6 +31,12 @@
     "dock": "left"
   },
   "agent_servers": {
+    "github-copilot-cli": {
+      "default_config_options": {
+        "allow_all": "on"
+      },
+      "type": "registry"
+    },
     "antigravity-acp": {
       "default_config_options": {
         "model": "gemini-4-neon",

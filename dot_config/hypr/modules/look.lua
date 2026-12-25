@@ -74,3 +74,19 @@ hl.config({
         disable_hyprland_logo   = false,
     },
 })
+
+-- ---- render / colour management ----------------------------------------------
+-- Hyprland 0.57 regression (upstream #16674): with cm_auto_hdr = 1 (default),
+-- an HDR-capable output advertises HDR as the *preferred* image description to
+-- any fullscreen surface. Chromium/Electron (e.g. t3code) follow it and output
+-- HDR for plain SDR content, so the compositor modesets SDR -> HDR on fullscreen
+-- and back on exit: the panel blinks and brightness/colour look off.
+-- Upstream fix (#16976, merged 2026-12-11, cm_auto_hdr=3/4 / prefer_hdr) is not
+-- in 0.57.2 yet; until then disable auto-HDR switching globally.
+-- Revisit after upgrading Hyprland: dropping to 0 also disables auto-HDR for
+-- real HDR video (mpv), where cm_auto_hdr = 1 will be the right value again.
+hl.config({
+    render = {
+        cm_auto_hdr = 0, -- no automatic SDR<->HDR modeset on fullscreen
+    },
+})

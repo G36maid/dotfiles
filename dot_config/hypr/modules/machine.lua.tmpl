@@ -1,7 +1,8 @@
 -- ============================================================================
 --  Machine profiles  —  single source of truth for per-host differences.
 --
---  >>> Set `current` below to this host's name. <<<
+--  >>> The active profile is set from chezmoi config (see .chezmoi.toml.tmpl,
+--  data key `profile`) — one value per host, no manual flipping. <<<
 --
 --  The active profile is merged on top of `default`, so each named profile
 --  only lists what DIFFERS. Add a new machine by adding an entry to `profiles`
@@ -23,8 +24,8 @@
 --  Consumed via `require("modules.machine")`.
 -- ============================================================================
 
--- >>> EDIT THIS LINE PER HOST <<<
-local current = "archfw13" -- "archfw13" | "g36archpc" | <new profile key>
+-- Rendered by chezmoi from the host's `profile` data key.
+local current = "{{ .profile }}" -- "archfw13" | "g36archpc" | <new profile key>
 
 local profiles = {
     -- Base profile (desktop-oriented). Also the fallback for any field a

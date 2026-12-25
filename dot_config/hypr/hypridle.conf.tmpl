@@ -13,16 +13,16 @@ general {
     ignore_systemd_inhibit = false              # honor systemd-inhibit --what=idle
 }
 
-# Auto-lock after 5 minutes idle
+# Auto-lock after idle (per-host: idleLockSeconds in .chezmoi.toml.tmpl)
 listener {
-    timeout = 300                       # seconds
+    timeout = {{ .idleLockSeconds }}    # seconds
     on-timeout = loginctl lock-session   # locks via loginctl → triggers lock_cmd above
     on-resume = killall -SIGUSR1 hyprlock # unlock when activity resumes
 }
 
-# Turn the screen off after 10 minutes idle
+# Turn the screen off after idle (per-host: idleDpmsSeconds)
 listener {
-    timeout = 600                       # seconds
+    timeout = {{ .idleDpmsSeconds }}    # seconds
     on-timeout = hyprctl dispatch dpms off
     on-resume = hyprctl dispatch dpms on
 }

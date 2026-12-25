@@ -13,12 +13,16 @@
     "hyprland/workspaces", //workspaces
     "group/hardware1",
     "group/hardware2",
+    {{- if eq .profile "g36archpc" }}
+    "pulseaudio"
+    {{- else }}
     "group/control",
+    {{- end }}
   ],
   "modules-center": ["hyprland/window"],
   "modules-right": [
     // "custom/codexbar",
-    "power-profiles-daemon",
+    {{ if eq .profile "g36archpc" }}//{{ end }}"power-profiles-daemon",
     "network",
     "tray",
     "clock",
@@ -31,7 +35,11 @@
   },
   "group/hardware1": {
     "orientation": "vertical",
+    {{- if eq .profile "g36archpc" }}
+    "modules": ["temperature", "custom/gpu-nvidia"],
+    {{- else }}
     "modules": ["battery", "temperature"],
+    {{- end }}
   },
   "group/hardware2": {
     "orientation": "vertical",

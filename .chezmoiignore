@@ -1,0 +1,17 @@
+{{ if not .gui }}
+.config/hypr
+.config/systemd/user/wayland-wm@hyprland.desktop.service.d
+.config/waybar
+.config/wofi
+.config/kitty
+.config/fcitx5
+.config/zed
+.config/code-flags.conf
+.config/dolphinrc
+.config/mimeapps.list
+{{ end }}
+
+# repo documentation & assets — never applied to $HOME
+README.md
+AGENTS.md
+screenshot.png

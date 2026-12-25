@@ -8,7 +8,7 @@ sourceDir = "{{ .chezmoi.sourceDir }}"
 # ---- Per-host values (the ONLY place host differences live) ----
 # Add a new machine by copying a branch below and adjusting the values.
 [data]
-{{- $h := .chezmoi.hostname }}
+{{- $h := lower .chezmoi.hostname }}
 {{- if eq $h "archfw13" }}
 profile = "archfw13"          # hypr machine.lua profile key
 gui = true                    # false on headless: .chezmoiignore drops GUI paths

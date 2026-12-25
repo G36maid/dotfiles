@@ -19,14 +19,18 @@
     "npm:pi-tps-meter",
     "git:github.com/G36maid/pi-interactive-subagents",
     "git:github.com/G36maid/pi-nested-agents-md",
-    "git:github.com/G36maid/pi-unhappy-index"
+    {
+      "source": "git:github.com/G36maid/pi-unhappy-index",
+      "extensions": [
+        "./pi-unhappy-index.ts"
+      ]
+    }
   ],
   "lastChangelogVersion": "1.7.0",
   "hideThinkingBlock": true,
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
-    "{\"source\":\"npm:pi-tool-display\",\"scope\":\"user\"}": "0.5.0",
-    "{\"source\":\"git:github.com/G36maid/pi-unhappy-index\",\"scope\":\"user\"}": "0.8.0"
+    "{\"source\":\"npm:pi-tool-display\",\"scope\":\"user\"}": "0.5.0"
   },
   "deviceId": "417c3fb5-0b6f-4e36-add0-d41dc768f50d",
   "markdown": {

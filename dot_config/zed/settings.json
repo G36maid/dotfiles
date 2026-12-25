@@ -69,10 +69,6 @@
       "position": "right"
     },
     "dock": "right",
-    "inline_assistant_model": {
-      "provider": "magpie",
-      "model": "group/glm-5.3-flash-fast"
-    },
     "default_profile": "write",
     "tool_permissions": {
       "tools": {
@@ -122,64 +118,28 @@
       }
     },
     "default_model": {
+      "enable_thinking": true,
       "model": "group/value",
       "provider": "magpie"
     },
     "favorite_models": [
       {
-        "provider": "Z.ai",
-        "model": "glm-5",
-        "enable_thinking": false
+        "provider": "magpie",
+        "model": "group/value",
+        "enable_thinking": true,
+        "effort": "high"
       },
       {
-        "provider": "copilot_chat",
-        "model": "claude-opus-4.6",
-        "enable_thinking": false
+        "provider": "magpie",
+        "model": "group/fast",
+        "enable_thinking": true,
+        "effort": "high"
       },
       {
-        "provider": "copilot_chat",
-        "model": "claude-sonnet-4.6",
-        "enable_thinking": false
-      },
-      {
-        "provider": "copilot_chat",
-        "model": "gpt-5-mini",
-        "enable_thinking": false
-      },
-      {
-        "provider": "copilot_chat",
-        "model": "claude-haiku-4.5",
-        "enable_thinking": false
-      },
-      {
-        "provider": "copilot_chat",
-        "model": "gpt-5.3-codex",
-        "enable_thinking": false
-      },
-      {
-        "provider": "copilot_chat",
-        "model": "grok-code-fast-1",
-        "enable_thinking": false
-      },
-      {
-        "provider": "copilot_chat",
-        "model": "gemini-3.1-pro-preview",
-        "enable_thinking": false
-      },
-      {
-        "provider": "Z.ai",
-        "model": "glm-4.7",
-        "enable_thinking": false
-      },
-      {
-        "provider": "google",
-        "model": "gemini-3.1-pro-preview",
-        "enable_thinking": false
-      },
-      {
-        "provider": "Z.ai",
-        "model": "glm-5.2",
-        "enable_thinking": false
+        "provider": "magpie",
+        "model": "group/heavy",
+        "enable_thinking": true,
+        "effort": "high"
       }
     ],
     "model_parameters": []
@@ -219,7 +179,7 @@
             },
             "display_name": "value · routing group",
             "max_output_tokens": 384000,
-            "max_tokens": 1384000,
+            "max_tokens": 1432576,
             "name": "group/value",
             "reasoning_effort": "high"
           },
@@ -247,7 +207,7 @@
             },
             "display_name": "hermes · routing group",
             "max_output_tokens": 384000,
-            "max_tokens": 1384000,
+            "max_tokens": 1432576,
             "name": "group/hermes",
             "reasoning_effort": "high"
           },
@@ -275,7 +235,7 @@
             },
             "display_name": "DeepSeek V4.1 Flash · routing group",
             "max_output_tokens": 384000,
-            "max_tokens": 1384000,
+            "max_tokens": 1432576,
             "name": "group/deepseek-v4.1-flash",
             "reasoning_effort": "high"
           },
@@ -415,7 +375,7 @@
             },
             "display_name": "GPT-6.3 Astra · routing group",
             "max_output_tokens": 128000,
-            "max_tokens": 1050000,
+            "max_tokens": 1178000,
             "name": "auto/gpt-6.3-astra",
             "reasoning_effort": "high"
           },
@@ -721,7 +681,7 @@
               "prompt_cache_key": false,
               "tools": true
             },
-            "display_name": "Hy4.1 flash · OpenRouter",
+            "display_name": "tencent/hy4.1-flash · OpenRouter",
             "max_output_tokens": 65536,
             "max_tokens": 1048576,
             "name": "openrouter/tencent/hy4.1-flash",
@@ -916,7 +876,7 @@
               "prompt_cache_key": false,
               "tools": true
             },
-            "display_name": "Toolcall Fast · OpenRouter",
+            "display_name": "scaledown/toolcall-fast · OpenRouter",
             "max_output_tokens": 90000,
             "max_tokens": 190000,
             "name": "openrouter/scaledown/toolcall-fast"
@@ -944,8 +904,8 @@
               "tools": true
             },
             "display_name": "DeepSeek V4.1 Flash 1214 (TEE) · OpenRouter",
-            "max_output_tokens": 65536,
-            "max_tokens": 1114112,
+            "max_output_tokens": 393216,
+            "max_tokens": 1441792,
             "name": "openrouter/deepseek/deepseek-v4.1-flash-1214:tee",
             "reasoning_effort": "high"
           },
@@ -959,7 +919,7 @@
             },
             "display_name": "GPT-6.3 Astra · OpenRouter",
             "max_output_tokens": 128000,
-            "max_tokens": 1050000,
+            "max_tokens": 1178000,
             "name": "openrouter/openai/gpt-6.3-astra",
             "reasoning_effort": "high"
           },
@@ -1044,6 +1004,244 @@
             "max_output_tokens": 524288,
             "max_tokens": 1572864,
             "name": "openrouter/minimax/minimax-m4",
+            "reasoning_effort": "high"
+          },
+          {
+            "capabilities": {
+              "chat_completions": true,
+              "images": true,
+              "parallel_tool_calls": false,
+              "prompt_cache_key": false,
+              "tools": true
+            },
+            "display_name": "sparkdash auto · routing group",
+            "max_output_tokens": 32000,
+            "max_tokens": 1080576,
+            "name": "group/sparkdash-auto",
+            "reasoning_effort": "high"
+          },
+          {
+            "capabilities": {
+              "chat_completions": true,
+              "images": true,
+              "parallel_tool_calls": false,
+              "prompt_cache_key": false,
+              "tools": true
+            },
+            "display_name": "DeepSeek V4.1 Flash 1214 · routing group",
+            "max_output_tokens": 384000,
+            "max_tokens": 1432576,
+            "name": "auto/deepseek-v4.1-flash-1214",
+            "reasoning_effort": "high"
+          },
+          {
+            "capabilities": {
+              "chat_completions": true,
+              "images": true,
+              "parallel_tool_calls": false,
+              "prompt_cache_key": false,
+              "tools": true
+            },
+            "display_name": "Step 5 · OpenCode Go",
+            "max_output_tokens": 65536,
+            "max_tokens": 1065536,
+            "name": "opencode-go/step-5",
+            "reasoning_effort": "high"
+          },
+          {
+            "capabilities": {
+              "chat_completions": true,
+              "images": true,
+              "parallel_tool_calls": false,
+              "prompt_cache_key": false,
+              "tools": true
+            },
+            "display_name": "anthropic/claude-opus-5.6:batch · OpenRouter",
+            "max_output_tokens": 128000,
+            "max_tokens": 1128000,
+            "name": "openrouter/anthropic/claude-opus-5.6:batch",
+            "reasoning_effort": "high"
+          },
+          {
+            "capabilities": {
+              "chat_completions": true,
+              "images": true,
+              "parallel_tool_calls": false,
+              "prompt_cache_key": false,
+              "tools": true
+            },
+            "display_name": "anthropic/claude-sonnet-5.6:batch · OpenRouter",
+            "max_output_tokens": 128000,
+            "max_tokens": 1128000,
+            "name": "openrouter/anthropic/claude-sonnet-5.6:batch",
+            "reasoning_effort": "high"
+          },
+          {
+            "capabilities": {
+              "chat_completions": true,
+              "images": true,
+              "parallel_tool_calls": false,
+              "prompt_cache_key": false,
+              "tools": true
+            },
+            "display_name": "google/gemini-helium:batch · OpenRouter",
+            "max_output_tokens": 65536,
+            "max_tokens": 1114112,
+            "name": "openrouter/google/gemini-helium:batch",
+            "reasoning_effort": "high"
+          },
+          {
+            "capabilities": {
+              "chat_completions": true,
+              "images": true,
+              "parallel_tool_calls": false,
+              "prompt_cache_key": false,
+              "tools": true
+            },
+            "display_name": "deepseek/deepseek-v4.1-flash-1214:batch · OpenRouter",
+            "max_output_tokens": 384000,
+            "max_tokens": 1432576,
+            "name": "openrouter/deepseek/deepseek-v4.1-flash-1214:batch",
+            "reasoning_effort": "high"
+          },
+          {
+            "capabilities": {
+              "chat_completions": true,
+              "images": true,
+              "parallel_tool_calls": false,
+              "prompt_cache_key": false,
+              "tools": true
+            },
+            "display_name": "openai/gpt-6.3-astra:batch · OpenRouter",
+            "max_output_tokens": 128000,
+            "max_tokens": 1178000,
+            "name": "openrouter/openai/gpt-6.3-astra:batch",
+            "reasoning_effort": "high"
+          },
+          {
+            "capabilities": {
+              "chat_completions": true,
+              "images": true,
+              "parallel_tool_calls": false,
+              "prompt_cache_key": false,
+              "tools": true
+            },
+            "display_name": "Big Pickle · OpenCode Zen Free",
+            "max_output_tokens": 32000,
+            "max_tokens": 192000,
+            "name": "opencode-zen-free/big-pickle",
+            "reasoning_effort": "high"
+          },
+          {
+            "capabilities": {
+              "chat_completions": true,
+              "images": true,
+              "parallel_tool_calls": false,
+              "prompt_cache_key": false,
+              "tools": true
+            },
+            "display_name": "MiMo-V2.6-Flash Free · OpenCode Zen Free",
+            "max_output_tokens": 32000,
+            "max_tokens": 232000,
+            "name": "opencode-zen-free/mimo-v2.6-flash-free",
+            "reasoning_effort": "high"
+          },
+          {
+            "capabilities": {
+              "chat_completions": true,
+              "images": true,
+              "parallel_tool_calls": false,
+              "prompt_cache_key": false,
+              "tools": true
+            },
+            "display_name": "DeepSeek V4.1 Flash Free · OpenCode Zen Free",
+            "max_output_tokens": 32000,
+            "max_tokens": 290624,
+            "name": "opencode-zen-free/deepseek-v4.1-flash-free",
+            "reasoning_effort": "high"
+          },
+          {
+            "capabilities": {
+              "chat_completions": true,
+              "images": true,
+              "parallel_tool_calls": false,
+              "prompt_cache_key": false,
+              "tools": true
+            },
+            "display_name": "Iceman Free · OpenCode Zen Free",
+            "max_output_tokens": 131072,
+            "max_tokens": 393216,
+            "name": "opencode-zen-free/iceman-free",
+            "reasoning_effort": "high"
+          },
+          {
+            "capabilities": {
+              "chat_completions": true,
+              "images": true,
+              "parallel_tool_calls": false,
+              "prompt_cache_key": false,
+              "tools": true
+            },
+            "display_name": "Nemotron 3.5 Super VL Free · OpenCode Zen Free",
+            "max_output_tokens": 131072,
+            "max_tokens": 1179648,
+            "name": "opencode-zen-free/nemotron-3.5-super-vl-free",
+            "reasoning_effort": "high"
+          },
+          {
+            "capabilities": {
+              "chat_completions": true,
+              "images": true,
+              "parallel_tool_calls": false,
+              "prompt_cache_key": false,
+              "tools": true
+            },
+            "display_name": "Nemotron 3.5 Lightning Free · OpenCode Zen Free",
+            "max_output_tokens": 262144,
+            "max_tokens": 524288,
+            "name": "opencode-zen-free/nemotron-3.5-lightning-free",
+            "reasoning_effort": "high"
+          },
+          {
+            "capabilities": {
+              "chat_completions": true,
+              "images": true,
+              "parallel_tool_calls": false,
+              "prompt_cache_key": false,
+              "tools": true
+            },
+            "display_name": "Hy4.1 flash Free · OpenCode Zen Free",
+            "max_output_tokens": 65536,
+            "max_tokens": 1048576,
+            "name": "opencode-zen-free/hy4-flash-free",
+            "reasoning_effort": "high"
+          },
+          {
+            "capabilities": {
+              "chat_completions": true,
+              "images": true,
+              "parallel_tool_calls": false,
+              "prompt_cache_key": false,
+              "tools": true
+            },
+            "display_name": "Muse Ember 1.1 Free · OpenCode Zen Free",
+            "max_output_tokens": 270000,
+            "max_tokens": 1318576,
+            "name": "opencode-zen-free/muse-ember-1.1-free",
+            "reasoning_effort": "high"
+          },
+          {
+            "capabilities": {
+              "chat_completions": true,
+              "images": true,
+              "parallel_tool_calls": false,
+              "prompt_cache_key": false,
+              "tools": true
+            },
+            "display_name": "Flint 1.1 Free · OpenCode Zen Free",
+            "max_output_tokens": 262144,
+            "max_tokens": 524288,
+            "name": "opencode-zen-free/flint-v1.1-free",
             "reasoning_effort": "high"
           }
         ]
@@ -1279,6 +1477,9 @@
   "base_keymap": "VSCode",
   "ui_font_size": 14,
   "buffer_font_size": 14,
+  "terminal": {
+    "font_size": 16
+  },
   "theme": {
     "mode": "dark",
     "light": "Tokyo Night Storm",

@@ -38,7 +38,7 @@
           }
         },
         {
-          "contextWindow": 1000000,
+          "contextWindow": 1048576,
           "cost": {
             "cacheRead": 0.003,
             "cacheWrite": 0,
@@ -96,12 +96,12 @@
           }
         },
         {
-          "contextWindow": 1000000,
+          "contextWindow": 1048576,
           "cost": {
-            "cacheRead": 0.03,
+            "cacheRead": 0.003,
             "cacheWrite": 0,
             "input": 0.15,
-            "output": 0.5
+            "output": 0.6
           },
           "id": "group/hermes",
           "input": [
@@ -127,10 +127,10 @@
         {
           "contextWindow": 1000000,
           "cost": {
-            "cacheRead": 0.03,
+            "cacheRead": 0.03436,
             "cacheWrite": 0,
-            "input": 0.15,
-            "output": 0.5
+            "input": 0.11952,
+            "output": 0.41831
           },
           "id": "group/glm-5.3-flash",
           "input": [
@@ -154,7 +154,7 @@
           }
         },
         {
-          "contextWindow": 1000000,
+          "contextWindow": 1048576,
           "cost": {
             "cacheRead": 0.003,
             "cacheWrite": 0,
@@ -298,6 +298,7 @@
         {
           "api": "openai-responses",
           "compat": {
+            "supportsOpenAIGrammarTools": true,
             "supportsStrictMode": true
           },
           "contextWindow": 922000,
@@ -331,6 +332,7 @@
         {
           "api": "openai-responses",
           "compat": {
+            "supportsOpenAIGrammarTools": true,
             "supportsStrictMode": true
           },
           "contextWindow": 922000,
@@ -443,7 +445,7 @@
           }
         },
         {
-          "contextWindow": 922000,
+          "contextWindow": 1050000,
           "cost": {
             "cacheRead": 0.4,
             "cacheWrite": 10,
@@ -540,7 +542,7 @@
             "image"
           ],
           "maxTokens": 384000,
-          "name": "DeepSeek V4.1 Flash 1017 · OpenCode Go",
+          "name": "DeepSeek V4.1 Flash · OpenCode Go",
           "reasoning": true,
           "thinkingLevelMap": {
             "high": "high",
@@ -548,7 +550,7 @@
             "max": "max",
             "medium": null,
             "minimal": null,
-            "off": null,
+            "off": "none",
             "xhigh": null
           }
         },
@@ -607,6 +609,7 @@
         {
           "api": "openai-responses",
           "compat": {
+            "supportsOpenAIGrammarTools": true,
             "supportsStrictMode": true
           },
           "contextWindow": 500000,
@@ -663,6 +666,7 @@
         {
           "api": "openai-responses",
           "compat": {
+            "supportsOpenAIGrammarTools": true,
             "supportsStrictMode": true
           },
           "contextWindow": 922000,
@@ -696,6 +700,7 @@
         {
           "api": "openai-responses",
           "compat": {
+            "supportsOpenAIGrammarTools": true,
             "supportsStrictMode": true
           },
           "contextWindow": 922000,
@@ -922,7 +927,7 @@
             "image"
           ],
           "maxTokens": 524288,
-          "name": "MiniMax M3.1 Flash · OpenCode Go",
+          "name": "MiniMax-M3.1-Flash · OpenCode Go",
           "reasoning": true,
           "thinkingLevelMap": {
             "high": "high",
@@ -1552,7 +1557,7 @@
           }
         },
         {
-          "contextWindow": 983040,
+          "contextWindow": 1048576,
           "cost": {
             "cacheRead": 0.0015,
             "cacheWrite": 0,
@@ -1565,8 +1570,8 @@
             "image"
           ],
           "maxTokens": 65536,
-          "name": "Hy4.1 flash · OpenRouter",
-          "reasoning": true,
+          "name": "tencent/hy4.1-flash · OpenRouter",
+          "reasoning": false,
           "thinkingLevelMap": {
             "high": "high",
             "low": null,
@@ -1581,7 +1586,7 @@
           "contextWindow": 1048576,
           "cost": {
             "cacheRead": 0.006,
-            "cacheWrite": 0,
+            "cacheWrite": 0.3,
             "input": 0.3,
             "output": 1.2
           },
@@ -1927,16 +1932,16 @@
             "image"
           ],
           "maxTokens": 90000,
-          "name": "Toolcall Fast · OpenRouter",
+          "name": "scaledown/toolcall-fast · OpenRouter",
           "reasoning": false
         },
         {
           "contextWindow": 1048576,
           "cost": {
-            "cacheRead": 0.006,
+            "cacheRead": 0.0006,
             "cacheWrite": 0,
-            "input": 0.013,
-            "output": 0.21
+            "input": 0.019,
+            "output": 0.13
           },
           "id": "openrouter/deepseek/deepseek-v4.1-flash-1214",
           "input": [
@@ -1959,17 +1964,17 @@
         {
           "contextWindow": 1048576,
           "cost": {
-            "cacheRead": 0.0021,
+            "cacheRead": 0.077,
             "cacheWrite": 0,
-            "input": 0.21,
-            "output": 1.1
+            "input": 0.55,
+            "output": 1.4
           },
           "id": "openrouter/deepseek/deepseek-v4.1-flash-1214:tee",
           "input": [
             "text",
             "image"
           ],
-          "maxTokens": 65536,
+          "maxTokens": 393216,
           "name": "DeepSeek V4.1 Flash 1214 (TEE) · OpenRouter",
           "reasoning": true,
           "thinkingLevelMap": {
@@ -1983,7 +1988,7 @@
           }
         },
         {
-          "contextWindow": 922000,
+          "contextWindow": 1050000,
           "cost": {
             "cacheRead": 0.4,
             "cacheWrite": 10,
@@ -2065,8 +2070,8 @@
           "cost": {
             "cacheRead": 0,
             "cacheWrite": 0,
-            "input": 4,
-            "output": 22
+            "input": 3.2,
+            "output": 17.6
           },
           "id": "openrouter/juice/juice-1",
           "input": [
@@ -2154,6 +2159,547 @@
             "off": null,
             "xhigh": "xhigh"
           }
+        },
+        {
+          "contextWindow": 1048576,
+          "cost": {
+            "cacheRead": 0.003,
+            "cacheWrite": 0,
+            "input": 0.15,
+            "output": 0.6
+          },
+          "id": "group/sparkdash-auto",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 32000,
+          "name": "sparkdash auto · routing group",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": "max",
+            "medium": null,
+            "minimal": null,
+            "off": null,
+            "xhigh": null
+          }
+        },
+        {
+          "contextWindow": 1048576,
+          "cost": {
+            "cacheRead": 0.003,
+            "cacheWrite": 0,
+            "input": 0.15,
+            "output": 0.6
+          },
+          "id": "auto/deepseek-v4.1-flash-1214",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 384000,
+          "name": "DeepSeek V4.1 Flash 1214 · routing group",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": "max",
+            "medium": null,
+            "minimal": null,
+            "off": null,
+            "xhigh": null
+          }
+        },
+        {
+          "contextWindow": 917504,
+          "cost": {
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "input": 0,
+            "output": 0
+          },
+          "id": "opencode-go/iceman-contributor-free",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 131072,
+          "name": "Iceman Contributor Free · OpenCode Go",
+          "reasoning": true
+        },
+        {
+          "contextWindow": 1048576,
+          "cost": {
+            "cacheRead": 0.2,
+            "cacheWrite": 0,
+            "input": 4,
+            "output": 20
+          },
+          "id": "opencode-go/gemini-4-argon",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 65536,
+          "name": "Gemini 4 Argon · OpenCode Go",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": null,
+            "medium": "medium",
+            "minimal": null,
+            "off": null,
+            "xhigh": null
+          }
+        },
+        {
+          "contextWindow": 983040,
+          "cost": {
+            "cacheRead": 0.042,
+            "cacheWrite": 0,
+            "input": 0.834,
+            "output": 2.501
+          },
+          "id": "opencode-go/hy4",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 65536,
+          "name": "Hy4 · OpenCode Go",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": null,
+            "max": null,
+            "medium": null,
+            "minimal": null,
+            "off": "none",
+            "xhigh": null
+          }
+        },
+        {
+          "api": "anthropic-messages",
+          "baseUrl": "http://127.0.0.1:3425",
+          "contextWindow": 1000000,
+          "cost": {
+            "cacheRead": 0.075,
+            "cacheWrite": 1.875,
+            "input": 1.5,
+            "output": 4.5
+          },
+          "id": "opencode-go/qwen4-max",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 262144,
+          "name": "Qwen4 Max · OpenCode Go",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": null,
+            "medium": null,
+            "minimal": null,
+            "off": null,
+            "xhigh": "xhigh"
+          }
+        },
+        {
+          "contextWindow": 1000000,
+          "cost": {
+            "cacheRead": 0.006,
+            "cacheWrite": 0,
+            "input": 0.3,
+            "output": 1.2
+          },
+          "id": "opencode-go/longcat-2.5",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 262144,
+          "name": "LongCat 2.5 · OpenCode Go",
+          "reasoning": true
+        },
+        {
+          "contextWindow": 1000000,
+          "cost": {
+            "cacheRead": 0.1,
+            "cacheWrite": 0,
+            "input": 1,
+            "output": 2.7
+          },
+          "id": "opencode-go/step-5",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 65536,
+          "name": "Step 5 · OpenCode Go",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": "max",
+            "medium": "medium",
+            "minimal": null,
+            "off": null,
+            "xhigh": "xhigh"
+          }
+        },
+        {
+          "api": "anthropic-messages",
+          "baseUrl": "http://127.0.0.1:3425",
+          "compat": {
+            "forceAdaptiveThinking": true
+          },
+          "contextWindow": 1000000,
+          "cost": {
+            "cacheRead": 0.2,
+            "cacheWrite": 5,
+            "input": 4,
+            "output": 20
+          },
+          "id": "openrouter/anthropic/claude-opus-5.6:batch",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 128000,
+          "name": "anthropic/claude-opus-5.6:batch · OpenRouter",
+          "promptCache": {
+            "long": 3600,
+            "short": 300
+          },
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": "max",
+            "medium": "medium",
+            "minimal": null,
+            "xhigh": "xhigh"
+          }
+        },
+        {
+          "api": "anthropic-messages",
+          "baseUrl": "http://127.0.0.1:3425",
+          "compat": {
+            "forceAdaptiveThinking": true
+          },
+          "contextWindow": 1000000,
+          "cost": {
+            "cacheRead": 0.1,
+            "cacheWrite": 2.5,
+            "input": 2,
+            "output": 10
+          },
+          "id": "openrouter/anthropic/claude-sonnet-5.6:batch",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 128000,
+          "name": "anthropic/claude-sonnet-5.6:batch · OpenRouter",
+          "promptCache": {
+            "long": 3600,
+            "short": 300
+          },
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": "max",
+            "medium": "medium",
+            "minimal": null,
+            "xhigh": "xhigh"
+          }
+        },
+        {
+          "contextWindow": 1048576,
+          "cost": {
+            "cacheRead": 0.075,
+            "cacheWrite": 0,
+            "input": 1.5,
+            "output": 7.5
+          },
+          "id": "openrouter/google/gemini-helium:batch",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 65536,
+          "name": "google/gemini-helium:batch · OpenRouter",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": null,
+            "medium": "medium",
+            "minimal": "minimal",
+            "off": null,
+            "xhigh": "xhigh"
+          }
+        },
+        {
+          "contextWindow": 1048576,
+          "cost": {
+            "cacheRead": 0.0006,
+            "cacheWrite": 0,
+            "input": 0.019,
+            "output": 0.13
+          },
+          "id": "openrouter/deepseek/deepseek-v4.1-flash-1214:batch",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 384000,
+          "name": "deepseek/deepseek-v4.1-flash-1214:batch · OpenRouter",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": "max",
+            "medium": null,
+            "minimal": null,
+            "off": null,
+            "xhigh": null
+          }
+        },
+        {
+          "contextWindow": 1050000,
+          "cost": {
+            "cacheRead": 0.4,
+            "cacheWrite": 10,
+            "input": 8,
+            "output": 40
+          },
+          "id": "openrouter/openai/gpt-6.3-astra:batch",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 128000,
+          "name": "openai/gpt-6.3-astra:batch · OpenRouter",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": "max",
+            "medium": "medium",
+            "minimal": null,
+            "off": null,
+            "xhigh": "xhigh"
+          }
+        },
+        {
+          "contextWindow": 160000,
+          "cost": {
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "input": 0,
+            "output": 0
+          },
+          "id": "opencode-zen-free/big-pickle",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 32000,
+          "name": "Big Pickle · OpenCode Zen Free",
+          "reasoning": true
+        },
+        {
+          "contextWindow": 200000,
+          "cost": {
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "input": 0,
+            "output": 0
+          },
+          "id": "opencode-zen-free/mimo-v2.6-flash-free",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 32000,
+          "name": "MiMo-V2.6-Flash Free · OpenCode Zen Free",
+          "reasoning": true
+        },
+        {
+          "contextWindow": 258624,
+          "cost": {
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "input": 0,
+            "output": 0
+          },
+          "id": "opencode-zen-free/deepseek-v4.1-flash-free",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 32000,
+          "name": "DeepSeek V4.1 Flash Free · OpenCode Zen Free",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": "max",
+            "medium": null,
+            "minimal": null,
+            "off": null,
+            "xhigh": null
+          }
+        },
+        {
+          "contextWindow": 262144,
+          "cost": {
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "input": 0,
+            "output": 0
+          },
+          "id": "opencode-zen-free/iceman-free",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 131072,
+          "name": "Iceman Free · OpenCode Zen Free",
+          "reasoning": true
+        },
+        {
+          "contextWindow": 1048576,
+          "cost": {
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "input": 0,
+            "output": 0
+          },
+          "id": "opencode-zen-free/nemotron-3.5-super-vl-free",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 131072,
+          "name": "Nemotron 3.5 Super VL Free · OpenCode Zen Free",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": null,
+            "medium": "medium",
+            "minimal": "minimal",
+            "off": "none",
+            "xhigh": "xhigh"
+          }
+        },
+        {
+          "contextWindow": 262144,
+          "cost": {
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "input": 0,
+            "output": 0
+          },
+          "id": "opencode-zen-free/nemotron-3.5-lightning-free",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 262144,
+          "name": "Nemotron 3.5 Lightning Free · OpenCode Zen Free",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": null,
+            "medium": "medium",
+            "minimal": null,
+            "off": "none",
+            "xhigh": null
+          }
+        },
+        {
+          "contextWindow": 983040,
+          "cost": {
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "input": 0,
+            "output": 0
+          },
+          "id": "opencode-zen-free/hy4-flash-free",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 65536,
+          "name": "Hy4.1 flash Free · OpenCode Zen Free",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": null,
+            "max": null,
+            "medium": null,
+            "minimal": null,
+            "off": "none",
+            "xhigh": null
+          }
+        },
+        {
+          "api": "openai-responses",
+          "compat": {
+            "supportsOpenAIGrammarTools": true,
+            "supportsStrictMode": true
+          },
+          "contextWindow": 1048576,
+          "cost": {
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "input": 0,
+            "output": 0
+          },
+          "id": "opencode-zen-free/muse-ember-1.1-free",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 270000,
+          "name": "Muse Ember 1.1 Free · OpenCode Zen Free",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": "max",
+            "medium": "medium",
+            "minimal": "minimal",
+            "off": null,
+            "xhigh": "xhigh"
+          }
+        },
+        {
+          "contextWindow": 262144,
+          "cost": {
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "input": 0,
+            "output": 0
+          },
+          "id": "opencode-zen-free/flint-v1.1-free",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 262144,
+          "name": "Flint 1.1 Free · OpenCode Zen Free",
+          "reasoning": true
         }
       ],
       "name": "magpie"
@@ -2177,6 +2723,441 @@
           "contextWindow": 1048576,
           "maxTokens": 32768,
           "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 }
+        }
+      ]
+    },
+    "magpie-r": {
+      "name": "magpie-r (responses api 實驗)",
+      "api": "openai-responses",
+      "apiKey": "magpie",
+      "baseUrl": "http://127.0.0.1:3425/v1",
+      "compat": {
+        "sendSessionAffinityHeaders": true
+      },
+      "models": [
+        {
+          "contextWindow": 1000000,
+          "cost": {
+            "cacheRead": 0.26,
+            "cacheWrite": 0,
+            "input": 1.4,
+            "output": 4.4
+          },
+          "id": "group/heavy",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 1000000,
+          "name": "heavy · routing group",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": "max",
+            "medium": null,
+            "minimal": null,
+            "off": null,
+            "xhigh": null
+          }
+        },
+        {
+          "contextWindow": 1048576,
+          "cost": {
+            "cacheRead": 0.003,
+            "cacheWrite": 0,
+            "input": 0.15,
+            "output": 0.6
+          },
+          "id": "group/value",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 384000,
+          "name": "value · routing group",
+          "promptCache": {
+            "short": 300
+          },
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": "max",
+            "medium": null,
+            "minimal": null,
+            "off": null,
+            "xhigh": null
+          }
+        },
+        {
+          "contextWindow": 1000000,
+          "cost": {
+            "cacheRead": 0.03,
+            "cacheWrite": 0,
+            "input": 0.15,
+            "output": 0.5
+          },
+          "id": "group/fast",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 384000,
+          "name": "fast · routing group",
+          "promptCache": {
+            "short": 300
+          },
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": "max",
+            "medium": null,
+            "minimal": null,
+            "off": null,
+            "xhigh": null
+          }
+        },
+        {
+          "contextWindow": 1048576,
+          "cost": {
+            "cacheRead": 0.003,
+            "cacheWrite": 0,
+            "input": 0.15,
+            "output": 0.6
+          },
+          "id": "group/hermes",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 384000,
+          "name": "hermes · routing group",
+          "promptCache": {
+            "short": 300
+          },
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": "max",
+            "medium": null,
+            "minimal": null,
+            "off": null,
+            "xhigh": null
+          }
+        },
+        {
+          "contextWindow": 1000000,
+          "cost": {
+            "cacheRead": 0.03436,
+            "cacheWrite": 0,
+            "input": 0.11952,
+            "output": 0.41831
+          },
+          "id": "group/glm-5.3-flash",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 131072,
+          "name": "GLM-5.3-flash · routing group",
+          "promptCache": {
+            "short": 300
+          },
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": "max",
+            "medium": null,
+            "minimal": null,
+            "off": null,
+            "xhigh": null
+          }
+        },
+        {
+          "contextWindow": 1048576,
+          "cost": {
+            "cacheRead": 0.003,
+            "cacheWrite": 0,
+            "input": 0.15,
+            "output": 0.6
+          },
+          "id": "group/deepseek-v4.1-flash",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 384000,
+          "name": "DeepSeek V4.1 Flash · routing group",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": "max",
+            "medium": null,
+            "minimal": null,
+            "off": null,
+            "xhigh": null
+          }
+        },
+        {
+          "contextWindow": 1000000,
+          "cost": {
+            "cacheRead": 0.26,
+            "cacheWrite": 0,
+            "input": 1.4,
+            "output": 4.4
+          },
+          "id": "auto/glm-5.3",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 131072,
+          "name": "GLM-5.3 · routing group",
+          "promptCache": {
+            "short": 300
+          },
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": "max",
+            "medium": null,
+            "minimal": null,
+            "off": null,
+            "xhigh": null
+          }
+        },
+        {
+          "contextWindow": 1000000,
+          "cost": {
+            "cacheRead": 0.03,
+            "cacheWrite": 0,
+            "input": 0.15,
+            "output": 0.5
+          },
+          "id": "group/glm-5.3-flash-provider",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 131072,
+          "name": "GLM-5.3-flash provider · routing group",
+          "promptCache": {
+            "short": 300
+          },
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": "max",
+            "medium": null,
+            "minimal": null,
+            "off": null,
+            "xhigh": null
+          }
+        },
+        {
+          "contextWindow": 1000000,
+          "cost": {
+            "cacheRead": 0.26,
+            "cacheWrite": 0,
+            "input": 1.4,
+            "output": 4.4
+          },
+          "id": "auto/glm-5.4",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 131072,
+          "name": "GLM-5.4 · routing group",
+          "promptCache": {
+            "short": 300
+          },
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": "max",
+            "medium": null,
+            "minimal": null,
+            "off": null,
+            "xhigh": null
+          }
+        },
+        {
+          "contextWindow": 202752,
+          "cost": {
+            "cacheRead": 0.24,
+            "cacheWrite": 0,
+            "input": 1.2,
+            "output": 4
+          },
+          "id": "auto/glm-5-turbo",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 131072,
+          "name": "GLM-5-Turbo · routing group",
+          "promptCache": {
+            "short": 300
+          },
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": null,
+            "max": null,
+            "medium": null,
+            "minimal": null,
+            "off": "none",
+            "xhigh": null
+          }
+        },
+        {
+          "api": "openai-responses",
+          "compat": {
+            "supportsOpenAIGrammarTools": true,
+            "supportsStrictMode": true
+          },
+          "contextWindow": 922000,
+          "cost": {
+            "cacheRead": 0.02,
+            "cacheWrite": 0.25,
+            "input": 0.2,
+            "output": 1.2
+          },
+          "id": "auto/gpt-5.6-luna",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 128000,
+          "name": "GPT-5.6 Luna · routing group",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": "max",
+            "medium": "medium",
+            "minimal": null,
+            "off": null,
+            "xhigh": "xhigh"
+          }
+        },
+        {
+          "api": "openai-responses",
+          "compat": {
+            "supportsOpenAIGrammarTools": true,
+            "supportsStrictMode": true
+          },
+          "contextWindow": 922000,
+          "cost": {
+            "cacheRead": 0.01,
+            "cacheWrite": 0.125,
+            "input": 0.1,
+            "output": 0.5
+          },
+          "id": "auto/gpt-6-luna",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 128000,
+          "name": "GPT-6 Luna · routing group",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": "max",
+            "medium": "medium",
+            "minimal": null,
+            "off": null,
+            "xhigh": "xhigh"
+          }
+        },
+        {
+          "contextWindow": 1048576,
+          "cost": {
+            "cacheRead": 0.3,
+            "cacheWrite": 3,
+            "input": 3,
+            "output": 15
+          },
+          "id": "auto/kimi-k3",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 1048576,
+          "name": "Kimi K3 · routing group",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": null,
+            "low": null,
+            "max": "max",
+            "medium": null,
+            "minimal": null,
+            "off": null,
+            "xhigh": null
+          }
+        },
+        {
+          "contextWindow": 1000000,
+          "cost": {
+            "cacheRead": 0.003,
+            "cacheWrite": 0,
+            "input": 0.15,
+            "output": 0.6
+          },
+          "id": "group/deepseek-v4.1-flash-provider",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 384000,
+          "name": "DeepSeek V4.1 Flash provider · routing group",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": "max",
+            "medium": null,
+            "minimal": null,
+            "off": null,
+            "xhigh": null
+          }
+        },
+        {
+          "contextWindow": 1048576,
+          "cost": {
+            "cacheRead": 0.003,
+            "cacheWrite": 0,
+            "input": 0.15,
+            "output": 0.6
+          },
+          "id": "group/sparkdash-auto",
+          "input": [
+            "text",
+            "image"
+          ],
+          "maxTokens": 32000,
+          "name": "sparkdash auto · routing group",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "high": "high",
+            "low": "low",
+            "max": "max",
+            "medium": null,
+            "minimal": null,
+            "off": null,
+            "xhigh": null
+          }
         }
       ]
     }

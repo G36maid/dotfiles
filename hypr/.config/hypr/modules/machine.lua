@@ -52,7 +52,25 @@ local profiles = {
     -- Framework 13 laptop (AMD APU, eDP panel, touchpad, logitech mice).
     archfw13 = {
         monitors = {
+            -- eDP-1 is the primary output (holds workspaces); external
+            -- screens are independent (extended desktop), never mirrored.
+            -- Note: mirrorOf info is absent from plain `hyprctl monitors` —
+            -- use `hyprctl monitors all`.
             { output = "eDP-1", mode = "2880x1920@120", position = "0x0",     scale = 2 },
+            -- TV on the HDMI expansion card (enumerates as DP-2). Its EDID
+            -- read fails at the DDC level (kernel: "No EDID read";
+            -- i2cdetect on the DDC bus finds nothing), so the kernel only
+            -- exposes the VESA fallback 640x480@60 and "highres" would pick
+            -- that. Force a CEA 1080p60 modeline (every HDMI TV syncs to
+            -- it); note Hyprland truncates modeline clocks to whole MHz
+            -- (runs at 148 MHz ≈ 59.8 Hz — within HDMI tolerance). This
+            -- also pins the ATEN projector to a safe 1080p60 when it is
+            -- plugged into the same card, so no separate rule is needed.
+            -- When the EDID is fixed, change mode to "preferred" and the
+            -- sink's native modes will show up in `hyprctl monitors`.
+            { output = "DP-2",
+              mode = "modeline 148.5 1920 2008 2052 2200 1080 1084 1089 1125 +hsync +vsync",
+              position = "auto-right", scale = 1 },
             { output = "",      mode = "highres",       position = "auto-up", scale = 2 },
         },
         sensitivity = 0,

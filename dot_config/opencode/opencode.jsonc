@@ -2,6 +2,18 @@
   "agents": {
     "title": {
       "model": "magpie/group/value"
+    },
+    "summary": {
+      "model": "magpie/group/value"
+    },
+    "compaction": {
+      "model": "magpie/group/value"
+    },
+    "general": {
+      "model": "magpie/group/value"
+    },
+    "explore": {
+      "model": "magpie/group/value"
     }
   },
   "plugins": [
@@ -18,6 +30,26 @@
     "magpie": {
       "compatibility": {
         "supportsPromptCacheKey": true
+      },
+      "models": {
+        "group/value": {
+          "settings": {
+            "reasoningEffort": "high"
+          },
+          "variants": []
+        },
+        "group/fast": {
+          "settings": {
+            "reasoningEffort": "high"
+          },
+          "variants": []
+        },
+        "group/heavy": {
+          "settings": {
+            "reasoningEffort": "high"
+          },
+          "variants": []
+        }
       },
       "name": "magpie",
       "package": "aisdk:@ai-sdk/openai-compatible",

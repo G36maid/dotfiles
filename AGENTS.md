@@ -42,7 +42,8 @@ No host branches. No manual flipping. Conflicts happen only in git, and `chezmoi
 - Keybinds reference runtime binaries (`hyprshot`, `playerctl`, `wpctl`, `brightnessctl`, `uwsm`, `uwsm-app`, …); missing binaries fail **silently** — key does nothing. `uwsm` is required since the uwsm launch routing landed.
 - `hypr/modules/binds.lua` binds `SUPER+N` twice; the center-window bind wins (later binding takes precedence).
 - Screenshot key is profile-dependent (`F11` desktop, `PRINT` laptop) — still defined per profile in `machine.lua`, don't hardcode.
-- `pi/.pi/agent/extensions/read-edit-hint/node_modules/` lives in `$HOME` (pi resolves it there now that files are real); reinstall with `pi` if missing.
+- Extension *packages* are installed per host by pi into `~/.pi/agent/npm/` (declared in `settings.json`); after changing the package list or upgrading, pi rewrites `settings.json` — absorb it with `chezmoi re-add .pi/agent/settings.json`.
+- `~/.pi/agent/extensions/` also holds tool-generated per-host files (`magpie.ts` written by the magpie gateway, `herdr-agent-state.ts` managed by herdr) — **never** `chezmoi add` them; they're rewritten by their own tools.
 - chezmoi only manages what's in the source tree; runtime state under `$HOME` (pi `npm/`, `sessions/`, opencode db, caches) is untouched by `apply`. Still, run `chezmoi diff` before `apply`.
 
 No build/test/lint tooling
